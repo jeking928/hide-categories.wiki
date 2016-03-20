@@ -1,0 +1,1 @@
+This plugin for Zen Cart will allow you to hide categories and the products within those categories.
